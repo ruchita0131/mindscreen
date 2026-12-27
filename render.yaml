@@ -26,7 +26,7 @@ services:
       - key: DEBUG
         value: "false"
       - key: ALLOWED_ORIGINS
-        value: https://mindscreen.vercel.app
+        value: https://mindscreen-two.vercel.app
       - key: CRISIS_HELPLINE_1
         value: "iCall: 9152987821"
       - key: CRISIS_HELPLINE_2

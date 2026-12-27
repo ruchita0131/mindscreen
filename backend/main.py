@@ -38,6 +38,7 @@ allowed_origins = [
     "http://127.0.0.1:5175",
     "http://localhost:3000",
     "https://mindscreen.vercel.app",
+    "https://mindscreen-two.vercel.app",
     settings.ALLOWED_ORIGINS,
 ]
 # Deduplicate
