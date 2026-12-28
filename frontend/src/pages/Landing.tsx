@@ -73,7 +73,7 @@ export default function Landing() {
               </h1>
               
               <p className="text-sm sm:text-base text-[#F0C0C6] font-medium leading-relaxed mb-7 max-w-lg mx-auto">
-                A quiet screening sanctuary integrating standardized PHQ-9 metrics, MentalBERT semantics, and voice acoustic biomarkers.
+                A quiet screening sanctuary integrating standardized PHQ-9 metrics, DistilRoBERTa emotion analysis, and browser acoustic descriptors.
               </p>
 
               <div className="flex items-center justify-center">
@@ -109,10 +109,10 @@ export default function Landing() {
         <section className="py-16 relative z-20">
           <div className="text-center mb-14">
             <h2 className="font-serif-title text-3xl sm:text-5xl italic font-normal tracking-tight mb-3 text-[#FFE8C2]">
-              A Calibrated Tri-Modal Pipeline
+              A Safety-Anchored Tri-Modal Pipeline
             </h2>
             <p className="text-[#E8B4B8]/90 max-w-xl mx-auto text-sm font-medium leading-relaxed">
-              Combining standardized self-reports, contextual language patterns, and vocal biomarkers for clinical-grade insight.
+              Combining standardized PHQ-9 self-reports, emotion-mapped language patterns, and client-side vocal descriptors with rule-based safety overrides.
             </p>
           </div>
           
@@ -120,21 +120,21 @@ export default function Landing() {
             {[
               {
                 icon: ClipboardList,
-                title: 'Clinical PHQ-9',
+                title: 'PHQ-9 Questionnaire',
                 weight: '20% Weight',
-                desc: 'Standardized 9-question depression severity metric calibrated to international diagnostic criteria.',
+                desc: 'Standardized 9-question depression severity metric with tier-floor protection and Item 9 crisis escalation.',
               },
               {
                 icon: Brain,
-                title: 'MentalBERT NLP',
+                title: 'DistilRoBERTa Emotion NLP',
                 weight: '50% Weight',
-                desc: 'Domain-adapted transformer analyzing semantic sentiment, cognitive distortions, and journal reflections.',
+                desc: 'Pretrained emotion transformer paired with a clause-scoped crisis-language filter to flag explicit risk.',
               },
               {
                 icon: Mic,
                 title: 'Vocal Acoustics',
                 weight: '30% Weight',
-                desc: 'Acoustic feature extraction isolating pitch variation, energy contours, and MFCC biomarkers.',
+                desc: 'Client-side Web Audio API extraction of RMS energy, zero-crossing rate, spectral centroid, rolloff, and speaking ratio.',
               }
             ].map((feature, i) => (
               <motion.div 
