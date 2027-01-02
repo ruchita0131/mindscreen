@@ -4,6 +4,8 @@
 
 MindScreen is a web-based research prototype that combines the Patient Health Questionnaire-9 (PHQ-9), an off-the-shelf text emotion classifier, and browser-extracted acoustic descriptors through weighted late fusion to produce a preliminary depression risk tier. It is not a diagnostic tool and has not undergone clinical validation.
 
+**[Live research prototype](https://mindscreen-two.vercel.app/) · [Local setup](#local-setup) · [API reference](#api-reference) · [Research limitations](#limitations)**
+
 Developed by Savitha G, Ruchita Saraf, Shravya Sanikere, Chandrika Lamani, and Apoorva K at RV Institute of Technology and Management, Bengaluru (RVITM Major Project BCS685).
 
 ---
@@ -197,7 +199,7 @@ The development server starts at `http://localhost:5173`.
 
 ## Deployment
 
-The live frontend is served from Vercel at `https://mindscreen.vercel.app`. The backend is hosted on Render at `https://mindscreen-rhe3.onrender.com`. The production API base URL is configured in `frontend/.env.production` and is not committed to this repository.
+The live frontend is served from Vercel at [https://mindscreen-two.vercel.app/](https://mindscreen-two.vercel.app/). The backend is hosted on Render at `https://mindscreen-rhe3.onrender.com`. The production API base URL is configured in `frontend/.env.production` and is not committed to this repository.
 
 ---
 
